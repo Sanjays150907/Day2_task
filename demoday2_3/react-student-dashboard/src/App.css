@@ -1,0 +1,49 @@
+.dashboard {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+header {
+  background: #263b80;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.student,
+.subjects {
+  background: white;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.student p {
+  margin-top: 10px;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  flex: 1;
+  min-width: 130px;
+  background: #dce7ff;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.box h2 {
+  color: #263b80;
+}
+
+.subjects li {
+  margin: 12px 25px;
+}

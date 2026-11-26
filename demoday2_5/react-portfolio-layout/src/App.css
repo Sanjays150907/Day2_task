@@ -1,0 +1,56 @@
+header {
+  background: #202020;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header p {
+  margin: 10px;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+}
+
+.section {
+  background: white;
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px #cccccc;
+}
+
+.section h2 {
+  margin-bottom: 15px;
+  color: #2563eb;
+}
+
+.section p {
+  line-height: 1.7;
+}
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.project-card {
+  background: #eaf0ff;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.project-card p {
+  margin-top: 10px;
+}

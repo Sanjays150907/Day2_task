@@ -1,0 +1,44 @@
+header {
+  background: #9c3d10;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+header p {
+  margin-top: 10px;
+}
+
+.menu-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.menu-card {
+  background: white;
+  width: 220px;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #e6c8ae;
+  box-shadow: 0 3px 10px #cccccc;
+}
+
+.menu-card p {
+  margin: 15px 0;
+  color: #9c3d10;
+}
+
+.menu-card h3 {
+  color: #9c3d10;
+}
+
+footer {
+  background: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
